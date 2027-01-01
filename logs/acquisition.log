@@ -26,3 +26,69 @@
 2027-01-01 16:17:25 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | South Korea | Import | fetched=200 | upserted=200
 2027-01-01 16:17:25 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] CSV hasil ETL disimpan ke data/processed/trade_top50_clean.csv
 2027-01-01 16:17:26 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] ETL selesai | Total baris 'TradeMap_Dataset' di DB: 2000 -> 2000
+2027-01-01 16:30:24 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] Memulai akuisisi UN Comtrade API (2020-2025, 50 HS-4) | Baris awal di DB: 0
+2027-01-01 16:30:38 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | China       | 2020 | fetched=95 | upserted=95
+2027-01-01 16:30:53 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | China       | 2021 | fetched=96 | upserted=96
+2027-01-01 16:31:02 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | China       | 2022 | fetched=98 | upserted=98
+2027-01-01 16:31:12 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | China       | 2023 | fetched=99 | upserted=99
+2027-01-01 16:31:21 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | China       | 2024 | fetched=99 | upserted=99
+2027-01-01 16:31:30 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | China       | 2025 | fetched=97 | upserted=97
+2027-01-01 16:31:39 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | Japan       | 2020 | fetched=93 | upserted=93
+2027-01-01 16:31:49 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | Japan       | 2021 | fetched=92 | upserted=92
+2027-01-01 16:31:58 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | Japan       | 2022 | fetched=94 | upserted=94
+2027-01-01 16:32:14 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | Japan       | 2023 | fetched=94 | upserted=94
+2027-01-01 16:32:23 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | Japan       | 2024 | fetched=93 | upserted=93
+2027-01-01 16:32:33 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | Japan       | 2025 | fetched=94 | upserted=94
+2027-01-01 16:32:40 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SKIPPED | India       | 2020 | Tidak ada data tersedia untuk India tahun 2020 di UN Comtrade
+2027-01-01 16:32:46 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SKIPPED | India       | 2021 | Tidak ada data tersedia untuk India tahun 2021 di UN Comtrade
+2027-01-01 16:32:50 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SKIPPED | India       | 2022 | Tidak ada data tersedia untuk India tahun 2022 di UN Comtrade
+2027-01-01 16:32:53 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SKIPPED | India       | 2023 | Tidak ada data tersedia untuk India tahun 2023 di UN Comtrade
+2027-01-01 16:32:58 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SKIPPED | India       | 2024 | Tidak ada data tersedia untuk India tahun 2024 di UN Comtrade
+2027-01-01 16:33:01 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SKIPPED | India       | 2025 | Tidak ada data tersedia untuk India tahun 2025 di UN Comtrade
+2027-01-01 16:33:09 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | USA         | 2020 | fetched=89 | upserted=89
+2027-01-01 16:33:26 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | USA         | 2021 | fetched=94 | upserted=94
+2027-01-01 16:33:42 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | USA         | 2022 | fetched=94 | upserted=94
+2027-01-01 16:33:53 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | USA         | 2023 | fetched=88 | upserted=88
+2027-01-01 16:34:05 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | USA         | 2024 | fetched=90 | upserted=90
+2027-01-01 16:34:13 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | USA         | 2025 | fetched=90 | upserted=90
+2027-01-01 16:34:22 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | South Korea | 2020 | fetched=90 | upserted=90
+2027-01-01 16:34:30 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | South Korea | 2021 | fetched=89 | upserted=89
+2027-01-01 16:34:39 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | South Korea | 2022 | fetched=91 | upserted=91
+2027-01-01 16:34:48 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | South Korea | 2023 | fetched=93 | upserted=93
+2027-01-01 16:34:57 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | South Korea | 2024 | fetched=94 | upserted=94
+2027-01-01 16:35:11 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] SUCCESS | South Korea | 2025 | fetched=90 | upserted=90
+2027-01-01 16:35:12 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] CSV hasil API disimpan ke data/processed/trade_uncomtrade_api.csv
+2027-01-01 16:35:13 | INFO     | acquire_api | [api_uncomtrade_20270101_093020_5265e4] Akuisisi selesai | Ringkasan={'SUCCESS': 24, 'SKIPPED': 6, 'FAILED': 0} | Total baris 'UN_Comtrade_API' di DB: 0 -> 2236
+2027-01-01 16:38:22 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] Memulai akuisisi UN Comtrade API (2020-2025, 50 HS-4) | Baris awal di DB: 2236
+2027-01-01 16:38:32 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | China       | 2020 | fetched=95 | upserted=95
+2027-01-01 16:38:44 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | China       | 2021 | fetched=96 | upserted=96
+2027-01-01 16:38:56 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | China       | 2022 | fetched=98 | upserted=98
+2027-01-01 16:39:05 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | China       | 2023 | fetched=99 | upserted=99
+2027-01-01 16:39:13 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | China       | 2024 | fetched=99 | upserted=99
+2027-01-01 16:39:24 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | China       | 2025 | fetched=97 | upserted=97
+2027-01-01 16:39:33 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | Japan       | 2020 | fetched=93 | upserted=93
+2027-01-01 16:39:42 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | Japan       | 2021 | fetched=92 | upserted=92
+2027-01-01 16:39:51 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | Japan       | 2022 | fetched=94 | upserted=94
+2027-01-01 16:40:01 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | Japan       | 2023 | fetched=94 | upserted=94
+2027-01-01 16:40:09 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | Japan       | 2024 | fetched=93 | upserted=93
+2027-01-01 16:40:18 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | Japan       | 2025 | fetched=94 | upserted=94
+2027-01-01 16:40:27 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | India       | 2020 | fetched=84 | upserted=84
+2027-01-01 16:40:36 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | India       | 2021 | fetched=82 | upserted=82
+2027-01-01 16:40:47 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | India       | 2022 | fetched=82 | upserted=82
+2027-01-01 16:40:59 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | India       | 2023 | fetched=85 | upserted=85
+2027-01-01 16:41:09 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | India       | 2024 | fetched=89 | upserted=89
+2027-01-01 16:41:19 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | India       | 2025 | fetched=87 | upserted=87
+2027-01-01 16:41:28 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | USA         | 2020 | fetched=89 | upserted=89
+2027-01-01 16:41:37 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | USA         | 2021 | fetched=94 | upserted=94
+2027-01-01 16:41:48 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | USA         | 2022 | fetched=94 | upserted=94
+2027-01-01 16:41:57 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | USA         | 2023 | fetched=88 | upserted=88
+2027-01-01 16:42:08 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | USA         | 2024 | fetched=90 | upserted=90
+2027-01-01 16:42:27 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | USA         | 2025 | fetched=90 | upserted=90
+2027-01-01 16:42:39 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | South Korea | 2020 | fetched=90 | upserted=90
+2027-01-01 16:42:48 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | South Korea | 2021 | fetched=89 | upserted=89
+2027-01-01 16:42:57 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | South Korea | 2022 | fetched=91 | upserted=91
+2027-01-01 16:43:05 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | South Korea | 2023 | fetched=93 | upserted=93
+2027-01-01 16:43:15 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | South Korea | 2024 | fetched=94 | upserted=94
+2027-01-01 16:43:23 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | South Korea | 2025 | fetched=90 | upserted=90
+2027-01-01 16:43:25 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] CSV hasil API disimpan ke data/processed/trade_uncomtrade_api.csv
+2027-01-01 16:43:25 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] Akuisisi selesai | Ringkasan={'SUCCESS': 30, 'SKIPPED': 0, 'FAILED': 0} | Total baris 'UN_Comtrade_API' di DB: 2236 -> 2745

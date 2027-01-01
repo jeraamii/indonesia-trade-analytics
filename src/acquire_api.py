@@ -27,7 +27,7 @@ REPORTER_CODE = "360"
 PARTNER_CODES = {
     "China": "156",
     "Japan": "392",
-    "India": "356",
+    "India": "699",
     "USA": "842",
     "South Korea": "410",
 }
