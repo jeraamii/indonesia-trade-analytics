@@ -1,0 +1,7 @@
+scenario_code,scenario_name,description,n_compared,spearman_rho,spearman_pvalue,kendall_tau,top5_overlap,top5_overlap_pct,top10_overlap,top10_overlap_pct,mean_abs_rank_shift,max_rank_shift,stability_verdict
+S1_DROP_2025,Hapus Tahun Terakhir (2025),Menghapus seluruh data 2025 (window menjadi 2020-2024) untuk menguji ketergantungan pada tahun terbaru.,242,0.8708,6.05e-76,0.7148,3/5,60.0,6/10,60.0,25.63,164,Stabil Moderat
+S2_SHOCK_PLUS100,Shock +100% (India-1804),"Menaikkan nilai ekspor 2025 sebesar +100% pada 1 titik data (Rank #11: India HS 1804 - Cocoa butter, fat and oil).",243,1.0,0.0,0.9997,5/5,100.0,9/10,90.0,0.03,4,Sangat Stabil
+S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR),Bobot indikator 'growth' diset 0; bobot 3 indikator tersisa dinormalisasi ulang proporsional.,243,0.8848,7.16e-82,0.7378,2/5,40.0,6/10,60.0,22.35,171,Stabil Moderat
+S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor,Bobot indikator 'value' diset 0; bobot 3 indikator tersisa dinormalisasi ulang proporsional.,243,0.8175,1.14e-59,0.6447,3/5,60.0,5/10,50.0,31.01,139,Sensitif / Berubah Signifikan
+S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY,Bobot indikator 'consistency' diset 0; bobot 3 indikator tersisa dinormalisasi ulang proporsional.,243,0.9204,2.91e-100,0.7723,4/5,80.0,8/10,80.0,19.65,143,Sangat Stabil
+S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data,Bobot indikator 'completeness' diset 0; bobot 3 indikator tersisa dinormalisasi ulang proporsional.,243,0.9965,1.79e-261,0.9818,5/5,100.0,10/10,100.0,2.12,60,Sangat Stabil

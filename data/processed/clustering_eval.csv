@@ -1,0 +1,6 @@
+k,inertia,silhouette_score,davies_bouldin_index,calinski_harabasz_score,is_selected
+2,630.15,0.4411,1.1031,130.74,False
+3,478.53,0.3665,1.1012,123.75,True
+4,400.86,0.2804,1.1191,113.51,False
+5,341.86,0.3091,1.0107,109.67,False
+6,296.7,0.2719,1.0745,107.88,False

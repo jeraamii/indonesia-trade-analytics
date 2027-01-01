@@ -1,0 +1,121 @@
+partner,hs_code,product_label,base_rank,base_score,scen_rank,scen_score,rank_diff,abs_rank_shift,scenario_code,scenario_name
+China,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",1,90.34,3,88.15,-2,2,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,1516,"Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, ...",2,90.04,2,90.18,0,0,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+USA,8543,"Electrical machines and apparatus, having individual functions, n.e.s. in chapter 85 and parts ...",3,88.44,1,91.44,2,2,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,2603,Copper ores and concentrates,4,82.32,6,82.78,-2,2,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,7202,Ferro-alloys,5,82.31,9,81.49,-4,4,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+India,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",6,81.76,5,84.53,1,1,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,8528,"Monitors and projectors, not incorporating television reception apparatus; reception apparatus ...",7,80.93,13,78.85,-6,6,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+Japan,2711,Petroleum gas and other gaseous hydrocarbons,8,80.04,11,80.56,-3,3,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,3823,Industrial monocarboxylic fatty acids; acid oils from refining; industrial fatty alcohols,9,78.35,18,76.54,-9,9,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,1517,"Margarine, other edible mixtures or preparations of animal or vegetable fats or oils and edible ...",10,77.87,19,76.39,-9,9,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+India,1804,"Cocoa butter, fat and oil",11,77.27,15,77.45,-4,4,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,2702,"Lignite, whether or not agglomerated (excl. jet)",12,77.13,7,82.05,5,5,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+Japan,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",13,76.23,24,74.69,-11,11,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+Japan,7403,"Copper, refined, and copper alloys, unwrought (excl. copper alloys of heading 7405)",14,76.09,178,57.65,-164,164,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+USA,6402,Footwear with outer soles and uppers of rubber or plastics (excl. waterproof footwear of heading ...,15,75.81,27,74.45,-12,12,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+South Korea,7202,Ferro-alloys,16,75.11,26,74.56,-10,10,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+USA,4202,"Trunks, suitcases, vanity cases, executive-cases, briefcases, school satchels, spectacle cases, ...",17,74.92,28,74.44,-11,11,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+Japan,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",18,74.66,32,73.27,-14,14,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,1605,"Crustaceans, molluscs and other aquatic invertebrates, prepared or preserved (excl. smoked)",19,74.65,8,82.03,11,11,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+USA,6404,"Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of ...",20,74.47,37,72.54,-17,17,S1_DROP_2025,Hapus Tahun Terakhir (2025)
+China,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",1,90.34,1,90.34,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,1516,"Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, ...",2,90.04,2,90.04,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+USA,8543,"Electrical machines and apparatus, having individual functions, n.e.s. in chapter 85 and parts ...",3,88.44,3,88.44,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,2603,Copper ores and concentrates,4,82.32,4,82.32,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,7202,Ferro-alloys,5,82.31,5,82.31,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+India,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",6,81.76,6,81.76,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,8528,"Monitors and projectors, not incorporating television reception apparatus; reception apparatus ...",7,80.93,8,80.93,-1,1,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+Japan,2711,Petroleum gas and other gaseous hydrocarbons,8,80.04,9,80.04,-1,1,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,3823,Industrial monocarboxylic fatty acids; acid oils from refining; industrial fatty alcohols,9,78.35,10,78.35,-1,1,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,1517,"Margarine, other edible mixtures or preparations of animal or vegetable fats or oils and edible ...",10,77.87,11,77.87,-1,1,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+India,1804,"Cocoa butter, fat and oil",11,77.27,7,81.12,4,4,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,2702,"Lignite, whether or not agglomerated (excl. jet)",12,77.13,12,77.13,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+Japan,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",13,76.23,13,76.23,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+Japan,7403,"Copper, refined, and copper alloys, unwrought (excl. copper alloys of heading 7405)",14,76.09,14,76.09,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+USA,6402,Footwear with outer soles and uppers of rubber or plastics (excl. waterproof footwear of heading ...,15,75.81,15,75.81,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+South Korea,7202,Ferro-alloys,16,75.11,16,75.11,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+USA,4202,"Trunks, suitcases, vanity cases, executive-cases, briefcases, school satchels, spectacle cases, ...",17,74.92,17,74.92,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+Japan,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",18,74.66,18,74.66,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,1605,"Crustaceans, molluscs and other aquatic invertebrates, prepared or preserved (excl. smoked)",19,74.65,19,74.65,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+USA,6404,"Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of ...",20,74.47,20,74.47,0,0,S2_SHOCK_PLUS100,Shock +100% (India-1804)
+China,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",1,90.34,15,86.2,-14,14,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,1516,"Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, ...",2,90.04,6,89.14,-4,4,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+USA,8543,"Electrical machines and apparatus, having individual functions, n.e.s. in chapter 85 and parts ...",3,88.44,23,84.61,-20,20,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,2603,Copper ores and concentrates,4,82.32,3,93.46,1,1,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,7202,Ferro-alloys,5,82.31,1,95.21,4,4,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+India,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",6,81.76,124,73.94,-118,118,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,8528,"Monitors and projectors, not incorporating television reception apparatus; reception apparatus ...",7,80.93,137,72.75,-130,130,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+Japan,2711,Petroleum gas and other gaseous hydrocarbons,8,80.04,2,93.82,6,6,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,3823,Industrial monocarboxylic fatty acids; acid oils from refining; industrial fatty alcohols,9,78.35,5,89.57,4,4,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,1517,"Margarine, other edible mixtures or preparations of animal or vegetable fats or oils and edible ...",10,77.87,9,88.28,1,1,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+India,1804,"Cocoa butter, fat and oil",11,77.27,24,84.54,-13,13,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,2702,"Lignite, whether or not agglomerated (excl. jet)",12,77.13,7,88.99,5,5,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+Japan,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",13,76.23,55,80.62,-42,42,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+Japan,7403,"Copper, refined, and copper alloys, unwrought (excl. copper alloys of heading 7405)",14,76.09,185,65.85,-171,171,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+USA,6402,Footwear with outer soles and uppers of rubber or plastics (excl. waterproof footwear of heading ...,15,75.81,34,83.14,-19,19,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+South Korea,7202,Ferro-alloys,16,75.11,61,80.35,-45,45,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+USA,4202,"Trunks, suitcases, vanity cases, executive-cases, briefcases, school satchels, spectacle cases, ...",17,74.92,12,87.04,5,5,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+Japan,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",18,74.66,4,89.91,14,14,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,1605,"Crustaceans, molluscs and other aquatic invertebrates, prepared or preserved (excl. smoked)",19,74.65,145,72.06,-126,126,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+USA,6404,"Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of ...",20,74.47,8,88.58,12,12,S3A_DROP_GROWTH,Hapus Indikator Pertumbuhan (CAGR)
+China,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",1,90.34,4,88.76,-3,3,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,1516,"Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, ...",2,90.04,2,93.86,0,0,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+USA,8543,"Electrical machines and apparatus, having individual functions, n.e.s. in chapter 85 and parts ...",3,88.44,3,91.83,0,0,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,2603,Copper ores and concentrates,4,82.32,13,78.84,-9,9,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,7202,Ferro-alloys,5,82.31,25,72.79,-20,20,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+India,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",6,81.76,7,84.97,-1,1,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,8528,"Monitors and projectors, not incorporating television reception apparatus; reception apparatus ...",7,80.93,1,95.14,6,6,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+Japan,2711,Petroleum gas and other gaseous hydrocarbons,8,80.04,18,75.95,-10,10,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,3823,Industrial monocarboxylic fatty acids; acid oils from refining; industrial fatty alcohols,9,78.35,23,73.12,-14,14,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,1517,"Margarine, other edible mixtures or preparations of animal or vegetable fats or oils and edible ...",10,77.87,21,73.85,-11,11,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+India,1804,"Cocoa butter, fat and oil",11,77.27,12,79.1,-1,1,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,2702,"Lignite, whether or not agglomerated (excl. jet)",12,77.13,64,67.0,-52,52,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+Japan,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",13,76.23,10,81.73,3,3,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+Japan,7403,"Copper, refined, and copper alloys, unwrought (excl. copper alloys of heading 7405)",14,76.09,5,86.64,9,9,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+USA,6402,Footwear with outer soles and uppers of rubber or plastics (excl. waterproof footwear of heading ...,15,75.81,20,74.78,-5,5,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+South Korea,7202,Ferro-alloys,16,75.11,17,76.45,-1,1,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+USA,4202,"Trunks, suitcases, vanity cases, executive-cases, briefcases, school satchels, spectacle cases, ...",17,74.92,32,71.39,-15,15,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+Japan,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",18,74.66,56,68.84,-38,38,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,1605,"Crustaceans, molluscs and other aquatic invertebrates, prepared or preserved (excl. smoked)",19,74.65,8,84.63,11,11,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+USA,6404,"Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of ...",20,74.47,50,69.38,-30,30,S3B_DROP_VALUE,Hapus Indikator Skala Nilai Ekspor
+China,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",1,90.34,1,93.93,0,0,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,1516,"Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, ...",2,90.04,3,89.6,-1,1,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+USA,8543,"Electrical machines and apparatus, having individual functions, n.e.s. in chapter 85 and parts ...",3,88.44,2,91.2,1,1,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,2603,Copper ores and concentrates,4,82.32,9,78.7,-5,5,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,7202,Ferro-alloys,5,82.31,5,82.08,0,0,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+India,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",6,81.76,4,89.41,2,2,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,8528,"Monitors and projectors, not incorporating television reception apparatus; reception apparatus ...",7,80.93,7,80.1,0,0,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+Japan,2711,Petroleum gas and other gaseous hydrocarbons,8,80.04,14,75.05,-6,6,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,3823,Industrial monocarboxylic fatty acids; acid oils from refining; industrial fatty alcohols,9,78.35,10,76.86,-1,1,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,1517,"Margarine, other edible mixtures or preparations of animal or vegetable fats or oils and edible ...",10,77.87,12,76.19,-2,2,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+India,1804,"Cocoa butter, fat and oil",11,77.27,19,73.68,-8,8,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,2702,"Lignite, whether or not agglomerated (excl. jet)",12,77.13,8,79.27,4,4,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+Japan,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",13,76.23,26,72.38,-13,13,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+Japan,7403,"Copper, refined, and copper alloys, unwrought (excl. copper alloys of heading 7405)",14,76.09,6,80.97,8,8,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+USA,6402,Footwear with outer soles and uppers of rubber or plastics (excl. waterproof footwear of heading ...,15,75.81,16,74.78,-1,1,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+South Korea,7202,Ferro-alloys,16,75.11,18,74.1,-2,2,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+USA,4202,"Trunks, suitcases, vanity cases, executive-cases, briefcases, school satchels, spectacle cases, ...",17,74.92,27,71.9,-10,10,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+Japan,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",18,74.66,38,70.79,-20,20,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,1605,"Crustaceans, molluscs and other aquatic invertebrates, prepared or preserved (excl. smoked)",19,74.65,20,73.56,-1,1,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+USA,6404,"Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of ...",20,74.47,36,71.03,-16,16,S3C_DROP_CONSISTENCY,Hapus Indikator Konsistensi YoY
+China,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",1,90.34,1,91.57,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+China,1516,"Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, ...",2,90.04,2,88.28,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+USA,8543,"Electrical machines and apparatus, having individual functions, n.e.s. in chapter 85 and parts ...",3,88.44,3,86.4,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+China,2603,Copper ores and concentrates,4,82.32,4,79.2,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+China,7202,Ferro-alloys,5,82.31,5,79.19,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+India,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",6,81.76,6,78.54,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+China,8528,"Monitors and projectors, not incorporating television reception apparatus; reception apparatus ...",7,80.93,7,77.56,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+Japan,2711,Petroleum gas and other gaseous hydrocarbons,8,80.04,8,76.51,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+China,3823,Industrial monocarboxylic fatty acids; acid oils from refining; industrial fatty alcohols,9,78.35,9,74.54,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+China,1517,"Margarine, other edible mixtures or preparations of animal or vegetable fats or oils and edible ...",10,77.87,10,73.97,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+India,1804,"Cocoa butter, fat and oil",11,77.27,11,73.26,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+China,2702,"Lignite, whether or not agglomerated (excl. jet)",12,77.13,12,73.09,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+Japan,7113,"Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal ...",13,76.23,13,72.04,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+Japan,7403,"Copper, refined, and copper alloys, unwrought (excl. copper alloys of heading 7405)",14,76.09,14,71.87,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+USA,6402,Footwear with outer soles and uppers of rubber or plastics (excl. waterproof footwear of heading ...,15,75.81,15,71.54,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+South Korea,7202,Ferro-alloys,16,75.11,16,70.72,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+USA,4202,"Trunks, suitcases, vanity cases, executive-cases, briefcases, school satchels, spectacle cases, ...",17,74.92,17,70.5,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+Japan,7501,"Nickel mattes, nickel oxide sinters and other intermediate products of nickel metallurgy :",18,74.66,18,70.18,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+China,1605,"Crustaceans, molluscs and other aquatic invertebrates, prepared or preserved (excl. smoked)",19,74.65,19,70.17,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data
+USA,6404,"Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of ...",20,74.47,20,69.96,0,0,S3D_DROP_COMPLETENESS,Hapus Indikator Kelengkapan Data

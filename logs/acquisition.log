@@ -92,3 +92,17 @@
 2027-01-01 16:43:23 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] SUCCESS | South Korea | 2025 | fetched=90 | upserted=90
 2027-01-01 16:43:25 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] CSV hasil API disimpan ke data/processed/trade_uncomtrade_api.csv
 2027-01-01 16:43:25 | INFO     | acquire_api | [api_uncomtrade_20270101_093817_20cd81] Akuisisi selesai | Ringkasan={'SUCCESS': 30, 'SKIPPED': 0, 'FAILED': 0} | Total baris 'UN_Comtrade_API' di DB: 2236 -> 2745
+2027-01-01 16:48:39 | INFO     | scoring | Memulai perhitungan skor potensi ekspor (Soal 2A)...
+2027-01-01 16:48:46 | INFO     | scoring | Data dimuat: 1392 baris ekspor UN Comtrade, 250 baris konteks TradeMap.
+2027-01-01 16:48:46 | INFO     | scoring | Hasil scoring disimpan ke data/processed/export_scores.csv (243 baris)
+2027-01-01 16:48:50 | INFO     | scoring | Tabel 'export_scores' berhasil diperbarui di Supabase PostgreSQL.
+2027-01-01 16:51:28 | INFO     | modeling | Memulai pipeline Machine Learning Clustering (Soal 2B)...
+2027-01-01 16:51:32 | INFO     | modeling | Jumlah klaster terpilih: k=3 (Silhouette=0.3665, DB=1.1012)
+2027-01-01 16:51:32 | INFO     | modeling | PCA 2D menjelaskan 78.42% varians (PC1=49.59%, PC2=28.84%)
+2027-01-01 16:51:40 | INFO     | modeling | Tabel 'export_clusters', 'cluster_profiles', dan 'clustering_eval' tersimpan di Supabase.
+2027-01-01 16:54:07 | INFO     | modeling | Memulai pipeline Machine Learning Clustering (Soal 2B)...
+2027-01-01 16:54:11 | INFO     | modeling | Jumlah klaster terpilih: k=3 (Silhouette=0.3665, DB=1.1012)
+2027-01-01 16:54:11 | INFO     | modeling | PCA 2D menjelaskan 78.42% varians (PC1=49.59%, PC2=28.84%)
+2027-01-01 16:54:30 | INFO     | modeling | Tabel 'export_clusters', 'cluster_profiles', dan 'clustering_eval' tersimpan di Supabase.
+2027-01-01 16:54:32 | INFO     | sensitivity | Memulai Uji Konsistensi & Stress Test Model (Soal 2C)...
+2027-01-01 16:54:44 | INFO     | sensitivity | Tabel 'sensitivity_summary' dan 'sensitivity_rank_shifts' tersimpan di Supabase.
