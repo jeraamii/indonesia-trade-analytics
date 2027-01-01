@@ -1,0 +1,28 @@
+2027-01-01 16:14:52 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] Memulai ETL TradeMap .xls | Baris awal di DB: 0
+2027-01-01 16:14:53 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] Top 50 komoditas HS-4 disimpan ke data/processed/top50_hs_codes.csv
+2027-01-01 16:15:00 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | China       | Export | fetched=200 | upserted=200
+2027-01-01 16:15:09 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | China       | Import | fetched=200 | upserted=200
+2027-01-01 16:15:17 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | Japan       | Export | fetched=200 | upserted=200
+2027-01-01 16:15:23 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | Japan       | Import | fetched=200 | upserted=200
+2027-01-01 16:15:29 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | India       | Export | fetched=200 | upserted=200
+2027-01-01 16:15:37 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | India       | Import | fetched=200 | upserted=200
+2027-01-01 16:15:43 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | USA         | Export | fetched=200 | upserted=200
+2027-01-01 16:15:51 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | USA         | Import | fetched=200 | upserted=200
+2027-01-01 16:15:59 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | South Korea | Export | fetched=200 | upserted=200
+2027-01-01 16:16:05 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] SUCCESS | South Korea | Import | fetched=200 | upserted=200
+2027-01-01 16:16:05 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] CSV hasil ETL disimpan ke data/processed/trade_top50_clean.csv
+2027-01-01 16:16:06 | INFO     | etl_xls | [etl_xls_20270101_091447_b79914] ETL selesai | Total baris 'TradeMap_Dataset' di DB: 0 -> 2000
+2027-01-01 16:16:12 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] Memulai ETL TradeMap .xls | Baris awal di DB: 2000
+2027-01-01 16:16:12 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] Top 50 komoditas HS-4 disimpan ke data/processed/top50_hs_codes.csv
+2027-01-01 16:16:18 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | China       | Export | fetched=200 | upserted=200
+2027-01-01 16:16:27 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | China       | Import | fetched=200 | upserted=200
+2027-01-01 16:16:33 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | Japan       | Export | fetched=200 | upserted=200
+2027-01-01 16:16:40 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | Japan       | Import | fetched=200 | upserted=200
+2027-01-01 16:16:48 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | India       | Export | fetched=200 | upserted=200
+2027-01-01 16:16:56 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | India       | Import | fetched=200 | upserted=200
+2027-01-01 16:17:03 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | USA         | Export | fetched=200 | upserted=200
+2027-01-01 16:17:10 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | USA         | Import | fetched=200 | upserted=200
+2027-01-01 16:17:17 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | South Korea | Export | fetched=200 | upserted=200
+2027-01-01 16:17:25 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] SUCCESS | South Korea | Import | fetched=200 | upserted=200
+2027-01-01 16:17:25 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] CSV hasil ETL disimpan ke data/processed/trade_top50_clean.csv
+2027-01-01 16:17:26 | INFO     | etl_xls | [etl_xls_20270101_091607_572ffd] ETL selesai | Total baris 'TradeMap_Dataset' di DB: 2000 -> 2000
