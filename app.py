@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 
 import numpy as np
@@ -8,6 +9,7 @@ import streamlit as st
 from plotly.subplots import make_subplots
 from sqlalchemy import text
 
+from src.ai_assistant import ask_trade_ai
 from src.db import get_engine
 from src.scoring import DEFAULT_WEIGHTS, compute_export_scores
 
@@ -54,6 +56,7 @@ def load_all_data() -> tuple[dict[str, pd.DataFrame], str]:
     """Muat seluruh tabel analitik dari Supabase dengan fallback otomatis ke CSV lokal."""
     tables = {}
     source_mode = "Supabase PostgreSQL (Live)"
+    eval_csv = PROCESSED_DIR / "ai_evaluation_report.csv"
 
     try:
         engine = get_engine()
@@ -89,7 +92,13 @@ def load_all_data() -> tuple[dict[str, pd.DataFrame], str]:
             tables["acquisition_logs"] = pd.read_sql(
                 text("SELECT * FROM acquisition_logs ORDER BY log_id DESC LIMIT 200"), conn
             )
-            
+
+            try:
+                tables["ai_eval"] = pd.read_sql(text("SELECT * FROM ai_evaluation_report"), conn)
+            except Exception:
+                conn.rollback()
+                tables["ai_eval"] = pd.read_csv(eval_csv) if eval_csv.exists() else pd.DataFrame()
+
     except Exception as e:
         source_mode = f"CSV Lokal (Fallback: {type(e).__name__})"
         df_xls = pd.read_csv(PROCESSED_DIR / "trade_top50_clean.csv", dtype={"hs_code": str})
@@ -108,6 +117,7 @@ def load_all_data() -> tuple[dict[str, pd.DataFrame], str]:
             PROCESSED_DIR / "sensitivity_rank_shifts.csv", dtype={"hs_code": str}
         )
         tables["acquisition_logs"] = pd.DataFrame()
+        tables["ai_eval"] = pd.read_csv(eval_csv) if eval_csv.exists() else pd.DataFrame()
 
     # Pastikan format hs_code konsisten 4 digit string
     for key in ["trade_data", "export_scores", "export_clusters", "sensitivity_shifts"]:
@@ -173,13 +183,14 @@ st.markdown(
     "berbasis **UN Comtrade Public API (2020–2025)** dan **TradeMap (2021–2024)**."
 )
 
-tab1, tab2, tab3, tab4, tab5 = st.tabs(
+tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs(
     [
         "📈 Overview & Trade Flow",
         "🎯 Export Potential & What-If",
         "🧩 ML Clustering (K-Means)",
         "🧪 Sensitivity & Stress Test",
         "🛠️ Pipeline Audit",
+        "🤖 AI Trade Analyst",
     ]
 )
 
@@ -257,10 +268,7 @@ with tab1:
 
     with col_right:
         st.subheader(f"Ekspor vs Impor ({year_range[0]}–{year_range[1]})")
-        bal_df = (
-            df_ov.groupby(["partner", "trade_flow"], as_index=False)["trade_value"]
-            .sum()
-        )
+        bal_df = df_ov.groupby(["partner", "trade_flow"], as_index=False)["trade_value"].sum()
         bal_df["val_usd_b"] = bal_df["trade_value"] / 1e6
 
         fig_bal = px.bar(
@@ -714,7 +722,7 @@ with tab4:
     k2.metric(
         "Stabilitas Hapus 2025 (Window 2020–2024)",
         f"ρ = {s_drop25['spearman_rho']:.4f}",
-        delta=f"Top-3 Baseline Tetap di 3 Besar",
+        delta="Top-3 Baseline Tetap di 3 Besar",
     )
     k3.metric(
         "Skenario Paling Sensitif",
@@ -867,7 +875,108 @@ with tab5:
         else:
             st.caption("File logs/acquisition.log tidak ditemukan.")
 
-    st.info(
-        "🤖 **Tahap 4 Ready:** Tab AI Policy Brief & Natural-Language Q&A akan terintegrasi langsung "
-        "dengan tabel `export_scores`, `cluster_profiles`, dan `sensitivity_summary` di langkah berikutnya."
+# =============================================================================
+# TAB 6: AI TRADE ANALYST & EVALUASI AKURASI (SOAL 4)
+# =============================================================================
+with tab6:
+    st.subheader("AI Trade Analyst (Data-Grounded Chatbot)")
+    st.caption(
+        "Chatbot ini membaca langsung tabel hasil analisis di Supabase (`export_clusters`, "
+        "`cluster_profiles`, `sensitivity_summary`, dan `trade_data`) untuk menjawab pertanyaan "
+        "pimpinan serta menjelaskan alasan rekomendasi tanpa halusinasi."
     )
+
+    secret_key = ""
+    try:
+        secret_key = st.secrets.get("GEMINI_API_KEY", "")
+    except Exception:
+        secret_key = ""
+    env_key = os.getenv("GEMINI_API_KEY", "")
+    default_key = secret_key or env_key
+
+    with st.expander("⚙️ Pengaturan Mode AI (Opsional)", expanded=False):
+        user_api_key = st.text_input(
+            "Gemini API Key (kosongkan untuk menggunakan kunci server/.env atau mode Fallback Lokal)",
+            type="password",
+            placeholder="AIza...",
+        )
+        active_key = user_api_key.strip() or default_key
+        if active_key:
+            st.success("Mode aktif: Gemini API + Data Grounding (dengan auto-fallback lokal).")
+        else:
+            st.info("Mode aktif: Fallback Analitik Lokal (Deterministic, 100% terikat tabel DB).")
+
+    if "chat_messages" not in st.session_state:
+        st.session_state["chat_messages"] = [
+            {
+                "role": "assistant",
+                "content": (
+                    "Halo! Saya **AI Trade Analyst** untuk dataset ekspor-impor Indonesia ke 5 negara mitra "
+                    "(China, Jepang, India, AS, Korea Selatan; 2020–2025). Silakan pilih pertanyaan cepat di bawah "
+                    "atau ketik pertanyaan analitis Anda."
+                ),
+                "meta": "System Ready",
+            }
+        ]
+
+    st.markdown("**Pertanyaan Cepat (1-Klik):**")
+    quick_prompts = [
+        "Apa Top 5 produk dan negara prioritas ekspor Indonesia beserta alasannya?",
+        "Apa produk prioritas ekspor nomor 1 ke USA dan bagaimana trennya?",
+        "Jelaskan hasil klastering K-Means dan aksi diplomasi tiap klaster.",
+        "Seberapa stabil model saat diuji stress test shock +100% dan hapus indikator?",
+        "Berapa ekspor nikel Indonesia ke Jerman tahun 2024? (Uji Anti-Halusinasi)",
+    ]
+    q_cols = st.columns(len(quick_prompts))
+    triggered_prompt = None
+    for i, (col, qp) in enumerate(zip(q_cols, quick_prompts)):
+        if col.button(qp[:42] + "...", key=f"qp_{i}", use_container_width=True, help=qp):
+            triggered_prompt = qp
+
+    for msg in st.session_state["chat_messages"]:
+        with st.chat_message(msg["role"]):
+            st.markdown(msg["content"])
+            if msg.get("meta"):
+                st.caption(msg["meta"])
+
+    with st.form("ai_chat_form", clear_on_submit=True):
+        user_q = st.text_input(
+            "Tanyakan sesuatu tentang data perdagangan, skor, klaster, atau stress test:",
+            placeholder="Contoh: Kenapa China HS 7501 jadi peringkat 1? atau cek HS 8543...",
+        )
+        submitted = st.form_submit_button("Kirim Pertanyaan", use_container_width=True)
+
+    final_prompt = triggered_prompt or (user_q.strip() if submitted and user_q.strip() else None)
+    if final_prompt:
+        st.session_state["chat_messages"].append({"role": "user", "content": final_prompt})
+        with st.spinner("Menganalisis tabel database & menyusun jawaban..."):
+            res = ask_trade_ai(
+                question=final_prompt,
+                data=data,
+                chat_history=st.session_state["chat_messages"][:-1],
+                api_key=active_key,
+            )
+        meta_txt = f"Mode: {res['mode']} | Retrieval kontekstual: {res['retrieved_items']} item"
+        if res.get("error"):
+            meta_txt += f" | Catatan fallback: {res['error'][:90]}"
+        st.session_state["chat_messages"].append(
+            {"role": "assistant", "content": res["answer"], "meta": meta_txt}
+        )
+        st.rerun()
+
+    if st.button("🗑️ Bersihkan Riwayat Chat"):
+        st.session_state["chat_messages"] = st.session_state["chat_messages"][:1]
+        st.rerun()
+
+    st.divider()
+    st.subheader("Audit Evaluasi AI vs Perhitungan Aktual (Soal 4)")
+    df_ai_eval = data.get("ai_eval", pd.DataFrame())
+    if not df_ai_eval.empty:
+        n_pass = int((df_ai_eval["eval_status"] == "PASS").sum())
+        e1, e2, e3 = st.columns(3)
+        e1.metric("Total Kasus Uji", f"{len(df_ai_eval)} skenario")
+        e2.metric("Akurasi Uji Otomatis", f"{n_pass}/{len(df_ai_eval)} PASS")
+        e3.metric("Uji Guardrail Anti-Halusinasi", "2 Skenario (OOS & Forecast)")
+        st.dataframe(df_ai_eval, use_container_width=True, hide_index=True)
+    else:
+        st.info("Jalankan `python -m src.eval_ai` untuk menghasilkan tabel audit evaluasi AI.")
