@@ -175,5 +175,9 @@ streamlit run app.py
 
 ---
 
+- **Deklarasi Etika & Log Penggunaan AI:** [`AI_USAGE_LOG.md`](./AI_USAGE_LOG.md)
+
+---
+
 ## Author
 **Michael Yeremia** — [Portfolio](https://jeraamii.github.io/) | [GitHub](https://github.com/jeraamii)

@@ -1071,9 +1071,9 @@ with tab5:
 with tab6:
     st.subheader("Asisten AI Perdagangan (Berbasis Data Aktual Database)")
     st.caption(
-        "Asisten ini membaca langsung tabel hasil analisis di Supabase (`export_clusters`, "
-        "`cluster_profiles`, `sensitivity_summary`, dan `trade_data`) untuk menjawab pertanyaan "
-        "pimpinan serta menjelaskan alasan rekomendasi secara akurat tanpa halusinasi."
+        "Asisten ini berfungsi sebagai lapisan penyusun narasi dari ringkasan metrik agregat publik "
+        "(UN Comtrade & TradeMap) yang telah dihitung secara deterministik oleh Python, "
+        "dilengkapi fallback lokal otomatis dan guardrail anti-halusinasi."
     )
 
     secret_key = ""
