@@ -1,5 +1,54 @@
-# AI Usage Log
+# Deklarasi Etika & Log Penggunaan AI (`AI_USAGE_LOG.md`)
 
-| Tanggal | Alat AI | Tujuan | Bagian yang Dibantu | Cara Verifikasi | Perubahan / Keputusan Sendiri |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 2027-01-01 | Gemini | Perencanaan arsitektur & skema DB | Struktur repo, DDL PostgreSQL (`schema.sql`), pemilihan cakupan Top 50 HS-4 | Mengecek ulang kesesuaian 9 field wajib PDF dan menjalankan DDL di Supabase | Menyesuaikan struktur folder lokal & verifikasi 10 file `.xls` 5 negara target |
+- **Nama Kandidat:** Michael Yeremia
+- **Posisi:** Analytic Engineer (Data Engineer & Data Scientist)
+- **Proyek:** Indonesia International Trade Analytics (UN Comtrade API 2020–2025 & TradeMap 2021–2024)
+- **Periode Pengerjaan:** 1–3 Januari 2027 (WIB)
+- **Repositori:** `https://github.com/jeraamii/indonesia-trade-analytics`
+- **Live Dashboard:** `https://indonesia-trade-analytics.streamlit.app`
+
+---
+
+## 1. Pernyataan Transparansi & Pembagian Peran (*Human-in-the-Loop*)
+
+Selama pengerjaan studi kasus ini, AI digunakan secara transparan sebagai **asisten produktivitas teknis** (*pair programmer*), bukan pengganti pengambilan keputusan analitis. Seluruh perumusan logika bisnis, eksekusi skrip, validasi data, audit visual, dan keputusan akhir sepenuhnya dilakukan serta dipertanggungjawabkan oleh kandidat.
+
+| Aspek | Peran Kandidat (Michael Yeremia) | Peran AI (Gemini) |
+| :--- | :--- | :--- |
+| **Perancangan & Brainstorming** | Merumuskan arsitektur *pipeline*, memilih 4 indikator skoring, menetapkan `k = 3` pada K-Means, menyusun skenario *stress test*, dan menentukan arah UX dashboard. | Memberikan alternatif struktur kode, opsi pustaka Python/Plotly, dan draf kerangka dokumentasi. |
+| **Implementasi Kode** | Mengintegrasikan modul, mengelola environment lokal & Supabase, mengeksekusi seluruh *pipeline*, serta menyesuaikan kode terhadap kondisi data aktual. | Menyusun *boilerplate* awal untuk skrip akuisisi, ETL, modeling, evaluasi, dan tata letak Streamlit. |
+| **Debugging & Audit** | Menjalankan pengujian langsung, menangkap error koneksi/API/rendering, melakukan audit visual per tab di *localhost* & cloud, serta menguji pertanyaan jebakan pada chatbot. | Membantu analisis *traceback* error dan menyarankan potongan perbaikan (*patch*) kode. |
+| **Verifikasi & Keputusan Akhir** | Memverifikasi seluruh metrik keluaran terhadap Supabase dan TradeMap, memastikan 0 kebocoran kredensial, dan menyetujui versi final sebelum setiap *commit* & *deploy*. | Tidak memiliki akses ke database, *dataset* mentah, terminal lokal, maupun kredensial produksi. |
+
+---
+
+## 2. Daftar Alat AI yang Digunakan
+
+1. **Gemini (AI Assistant untuk Pengembangan)**
+   - **Tujuan:** Pembuatan *boilerplate* kode Python/SQL/Streamlit, *brainstorming* struktur solusi, *debugging* error teknis, dan penyusunan draf awal dokumentasi.
+   - **Batasan:** Tidak ada *dataset* mentah maupun salinan basis data yang diberikan ke AI selama pengembangan. Seluruh angka analitik dihitung secara lokal dan deterministik oleh skrip Python terhadap PostgreSQL.
+2. **Gemini API — `gemini-3.5-flash-lite` (Komponen Produk pada Soal 4)**
+   - **Tujuan:** Berfungsi sebagai lapisan penyusun narasi (*explanation layer*) pada prototipe **Asisten AI Perdagangan** di Tab 6 dashboard untuk menjelaskan alasan rekomendasi produk/negara dari ringkasan metrik agregat publik (UN Comtrade & TradeMap) yang sudah dihitung terlebih dahulu oleh Python, dilengkapi *fallback* deterministik lokal.
+
+---
+
+## 3. Log Kronologis Penggunaan AI (Tersinkron dengan `git log` & Log Pipeline)
+
+| Waktu (WIB) & Tahap | Bagian Tugas yang Dibantu AI | Tujuan Penggunaan AI | Metode Verifikasi Mandiri oleh Kandidat | Perubahan & Koreksi yang Dilakukan Kandidat |
+| :--- | :--- | :--- | :--- | :--- |
+| **1 Jan 2027 (16:29 WIB)**<br>Soal 1 (Bagian A): Setup Proyek, Skema PostgreSQL & ETL TradeMap (`feat: setup project, postgres schema, and etl xls pipeline`) | Pembuatan *boilerplate* struktur repositori, DDL tabel PostgreSQL (*idempotent upsert* + tabel log), dan skrip ETL pembersihan dataset TradeMap (`.xls`). | Mempercepat penyiapan skema database relasional dan parser file mentah TradeMap agar langsung siap diisi data API. | Mengeksekusi inisialisasi skema di Supabase PostgreSQL dan memverifikasi hasil parsing TradeMap (2021–2024) pada tabel `trade_data`. | Menyesuaikan konfigurasi koneksi Supabase, memastikan standarisasi format kode HS 4 digit (`zfill(4)`), dan memastikan konsistensi satuan *Thousand USD*. |
+| **1 Jan 2027 (16:42 – 16:44 WIB)**<br>Soal 1 (Bagian B): Akuisisi UN Comtrade API (`complete UN Comtrade API acquisition (2020-2025) with India code fix`) | *Boilerplate* pemanggilan UN Comtrade Public API (Top 50 HS-4 ekspor & impor, 2020–2025), mekanisme *retry/rate limit*, serta *file & DB logging*. | Mempercepat penulisan skrip akuisisi otomatis yang tahan gagal dan bebas duplikasi data. | Menjalankan akuisisi penuh di lokal, memeriksa `logs/acquisition.log` (16:42 WIB) & tabel `acquisition_logs` (`74 SUCCESS`, `6 SKIPPED`, `0 FAILED`, total `4.745` baris), serta validasi silang TradeMap vs UN Comtrade 2024 (selisih `<0,8%` di 5 negara). | Mengidentifikasi dan memperbaiki anomali kode mitra India (`356 -> 699`) pada UN Comtrade API sehingga data India 2020–2025 terakuisisi lengkap dan cocok dengan TradeMap. |
+| **1 Jan 2027 (16:56 WIB)**<br>Soal 2: Scoring, Klastering K-Means & Stress Test (`add export potential scoring, k-means clustering, and sensitivity stress tests`) | *Boilerplate* kalkulasi skor komposit 4 indikator, evaluasi K-Means (`k = 2..6`), proyeksi PCA 2D, dan 6 skenario *stress test* (Spearman & Kendall). | Mempercepat implementasi perhitungan vektorisasi `pandas`/`scikit-learn` dan *debugging* normalisasi bobot. | Mengeksekusi seluruh modul modeling dan menulis hasilnya ke Supabase; memverifikasi peringkat Top 5 (China HS 7501, China HS 1516, USA HS 8543, dst.), metrik Silhouette/Davies-Bouldin/Elbow, serta hasil *stress test* (`ρ = 1.0000` pada *shock* +100%; `ρ = 0.8175` pada penghapusan skala nilai). | Menetapkan pemilihan `k = 3` (keseimbangan metrik dan interpretabilitas kebijakan dibanding `k = 2`), serta menyempurnakan penamaan segmen klaster dan rekomendasi aksi strategis. |
+| **1 Jan 2027 (17:12 WIB)**<br>Soal 3 (Tahap Awal): Dashboard Streamlit 5 Tab (`add interactive 5-tab Streamlit dashboard connected to Supabase`) | *Boilerplate* antarmuka 5 tab Streamlit, konektor baca Supabase + *fallback* CSV lokal, simulator bobot *What-If*, dan visualisasi Plotly. | Mempercepat pembuatan dashboard interaktif yang langsung terhubung ke tabel produksi Supabase. | Menjalankan `streamlit run app.py` di lokal, memverifikasi status koneksi hijau `Supabase PostgreSQL (Live)`, serta menguji filter negara, rentang tahun, dan slider *What-If*. | Menata ulang komponen KPI, tabel interaktif, dan tombol ekspor CSV agar seluruh hasil Soal 1 & 2 mudah ditelusuri dalam satu aplikasi. |
+| **1 Jan 2027 (17:22 – 17:36 WIB)**<br>Soal 4: Asisten AI Perdagangan (Tab 6) & Evaluasi (`add grounded AI trade analyst chatbot...` & `switch to gemini-3.5-flash-lite...`) | *Boilerplate* integrasi SDK `google-genai`, modul seleksi ringkasan metrik terhitung di Python, *fallback* lokal deterministik, dan skrip evaluasi otomatis 8 skenario. | Membangun lapisan penjelasan naratif atas hasil skoring & klastering yang tetap tahan gagal saat API tidak tersedia. | Menjalankan `python -m src.eval_ai` dengan hasil **8/8 PASS** terhadap *ground truth* Python, lalu menguji langsung lewat chat memakai pertanyaan jebakan luar cakupan (*"berapa tahun Indonesia bisa setara dengan China"*). | Memigrasikan model ke `gemini-3.5-flash-lite` dan memperketat *guardrail* anti-halusinasi agar menolak proyeksi >2025 & negara luar 5 mitra sambil tetap menyertakan fakta historis hasil perhitungan lokal. |
+| **1 Jan 2027 (17:41 WIB)**<br>Dokumentasi Teknis (`add complete project README with architecture, results, and AI audit`) | Penyusunan draf struktur `README.md` (arsitektur sistem, panduan eksekusi, ringkasan hasil analitik, dan audit evaluasi AI). | Merapikan dokumentasi repositori agar mudah direproduksi dan ditinjau oleh tim seleksi. | Memeriksa kesesuaian seluruh angka, perintah instalasi, dan struktur folder pada `README.md` terhadap kondisi aktual proyek. | Menyesuaikan detail perintah, daftar file, dan ringkasan angka agar 100% selaras dengan keluaran aktual *pipeline*. |
+| **3 Jan 2027 (00:06 – 00:23 WIB)**<br>Audit Visual Menyeluruh & Polesan UI/UX (`fix : overlay fix` & `fix : polish dashboard UI in Indonesian...`) | *Debugging* bug tata letak/overlay grafik Plotly dan penulisan ulang `app.py` dengan perbaikan urutan sumbu serta penyeragaman bahasa. | Membereskan temuan audit visual dan melengkapi kebutuhan penyajian eksekutif Soal 3. | Melakukan inspeksi visual seluruh 6 tab lewat *localhost* sebelum dan sesudah perbaikan untuk memastikan tidak ada grafik bertabrakan atau label terpotong. | Memperbaiki *overlay* tampilan dan 3 bug visual (mengunci urutan Top-N Tab 2, meringkas legenda PCA 2D Tab 3 agar tidak menabrak sumbu-X, mengunci urutan Top-20 *rank shift* Tab 4); mengganti warna garis `Japan` ke `#38BDF8` agar kontras di *dark mode*; menampilkan seluruh tahun `2020–2025` di heatmap Tab 5; menambahkan grafik Top 5 Komoditas HS-4 (Tab 1) & kartu Rekomendasi Prioritas + alasan (Tab 2); menggeser kolom `Status (PASS)` ke depan di Tab 6; serta menyeragamkan seluruh UI ke Bahasa Indonesia. |
+| **3 Jan 2027 (00:36 – 00:38 WIB)**<br>Deployment Streamlit Cloud & Finalisasi (`fix : fix k=3 selected status display` & `feat : add live dashboard URL to README`) | *Debugging* perbedaan render komponen `CheckboxColumn` di server cloud dan validasi format Secrets TOML. | Memastikan aplikasi berjalan stabil secara publik di Streamlit Community Cloud dengan koneksi database live. | Menguji langsung URL produksi `indonesia-trade-analytics.streamlit.app`, memeriksa status `Supabase PostgreSQL (Live)`, memverifikasi render ulang Tab 3, dan mengecek tautan di `README.md`. | Mengonfigurasi Secrets TOML (`pooler.supabase.com` & `GEMINI_API_KEY`) secara mandiri di Streamlit Cloud, mengganti kolom `CheckboxColumn` yang kosong di cloud menjadi kolom status teks eksplisit **`Terpilih`** untuk `k = 3`, serta menempelkan tautan dashboard live ke `README.md`. |
+
+---
+
+## 4. Prinsip Integritas, Tata Kelola Data, dan Reproduksibilitas
+
+- **Tata Kelola Data & Privasi:** Tidak ada *dataset* mentah maupun salinan basis data yang diunggah ke alat AI selama pengembangan. Data yang diolah sepenuhnya merupakan statistik perdagangan internasional publik (UN Comtrade & TradeMap), dan seluruh kalkulasi analitik dieksekusi oleh skrip Python secara deterministik.
+- **Keamanan Kredensial:** Seluruh kredensial sensitif (`DATABASE_URL` dan `GEMINI_API_KEY`) disimpan secara lokal di `.env` (terdaftar pada `.gitignore`) serta pada *encrypted Secrets* Streamlit Community Cloud; tidak ada kredensial yang diunggah ke repositori publik.
+- **Tanggung Jawab Penuh:** Kandidat memahami alur kerja setiap modul secara menyeluruh dan siap mempresentasikan, mendemonstrasikan, serta menjelaskan keputusan teknis maupun analitisnya pada tahap wawancara teknis.
