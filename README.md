@@ -2,7 +2,7 @@
 
 End-to-end data engineering pipeline, quantitative trade scoring, machine learning segmentation, consistency stress-testing, interactive dashboard, and data-grounded AI assistant analyzing Indonesia's bilateral trade performance (**2020–2025**) with five strategic partner countries: **China, Japan, India, USA, and South Korea**.
 
-> **Live Dashboard:** `[Insert Streamlit Community Cloud URL after deployment]`
+> **Live Dashboard:** [https://indonesia-trade-analytics.streamlit.app](https://indonesia-trade-analytics.streamlit.app)
 
 ---
 
