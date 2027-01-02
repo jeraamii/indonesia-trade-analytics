@@ -152,18 +152,18 @@ GEMINI_MODEL=gemini-3.5-flash-lite
 
 ### 3. Run the End-to-End Pipeline
 ```bash
-# Stage 1: Automated UN Comtrade API ingestion
+# Step 1 (Task 1): Automated UN Comtrade API ingestion
 python -m src.acquire_api
 
-# Stage 2: Scoring, K-Means clustering, & sensitivity stress testing
+# Step 2 (Task 2): Scoring, K-Means clustering, & sensitivity stress testing
 python -m src.scoring
 python -m src.modeling
 python -m src.sensitivity
 
-# Stage 4: Automated AI evaluation audit
+# Step 3 (Task 4): Automated AI evaluation audit (generates Tab 6 audit table)
 python -m src.eval_ai
 
-# Stage 3: Launch interactive dashboard
+# Step 4 (Task 3): Launch interactive dashboard
 streamlit run app.py
 ```
 
