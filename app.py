@@ -772,9 +772,18 @@ with tab3:
         fig_eval.update_yaxes(title_text="Silhouette", secondary_y=True)
         st.plotly_chart(fig_eval, use_container_width=True)
 
+        df_eval_disp = df_eval.copy()
+        df_eval_disp["status_pilih"] = df_eval_disp["is_selected"].apply(
+            lambda v: "Terpilih"
+            if str(v).strip().lower() in {"true", "1", "1.0", "yes", "t"}
+            else "-"
+        )
+        if not df_eval_disp["status_pilih"].eq("Terpilih").any():
+            df_eval_disp.loc[df_eval_disp["k"] == 3, "status_pilih"] = "Terpilih"
+
         st.dataframe(
-            df_eval[
-                ["k", "silhouette_score", "davies_bouldin_index", "calinski_harabasz_score", "is_selected"]
+            df_eval_disp[
+                ["k", "silhouette_score", "davies_bouldin_index", "calinski_harabasz_score", "status_pilih"]
             ],
             use_container_width=True,
             hide_index=True,
@@ -783,7 +792,7 @@ with tab3:
                 "silhouette_score": st.column_config.NumberColumn("Silhouette", format="%.4f"),
                 "davies_bouldin_index": st.column_config.NumberColumn("Davies-Bouldin", format="%.4f"),
                 "calinski_harabasz_score": st.column_config.NumberColumn("Calinski-Harabasz", format="%.2f"),
-                "is_selected": st.column_config.CheckboxColumn("Terpilih"),
+                "status_pilih": st.column_config.TextColumn("Status"),
             },
         )
 
