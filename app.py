@@ -127,9 +127,7 @@ def load_all_data() -> tuple[dict[str, pd.DataFrame], str]:
     return tables, source_mode
 
 
-# =============================================================================
 # LOAD DATA & SIDEBAR FILTERS
-# =============================================================================
 data, source_mode = load_all_data()
 df_trade = data["trade_data"]
 df_api_all = df_trade[df_trade["source"] == "UN_Comtrade_API"].copy()
@@ -185,18 +183,16 @@ st.markdown(
 
 tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs(
     [
-        "📈 Overview & Trade Flow",
-        "🎯 Export Potential & What-If",
-        "🧩 ML Clustering (K-Means)",
-        "🧪 Sensitivity & Stress Test",
-        "🛠️ Pipeline Audit",
-        "🤖 AI Trade Analyst",
+        "Overview & Trade Flow",
+        "Export Potential & What-If",
+        "ML Clustering (K-Means)",
+        "Sensitivity & Stress Test",
+        "Pipeline Audit",
+        "AI Trade Analyst",
     ]
 )
 
-# =============================================================================
 # TAB 1: OVERVIEW & TRADE FLOW
-# =============================================================================
 with tab1:
     df_ov = df_api_all[
         (df_api_all["partner"].isin(selected_partners))
@@ -328,9 +324,7 @@ with tab1:
             "Seluruh negara menunjukkan kesesuaian lintas sumber di bawah 1% — memvalidasi konsistensi satuan Thousand USD dan cakupan HS-4."
         )
 
-# =============================================================================
 # TAB 2: EXPORT POTENTIAL & WHAT-IF SIMULATOR
-# =============================================================================
 with tab2:
     st.subheader("Simulator Bobot Indikator Potensi Ekspor (What-If Analysis)")
     st.caption(
@@ -563,9 +557,7 @@ with tab2:
             fig_ind.update_layout(height=340, xaxis_range=[0, 112], yaxis_title="")
             st.plotly_chart(fig_ind, use_container_width=True)
 
-# =============================================================================
 # TAB 3: ML CLUSTERING (K-MEANS)
-# =============================================================================
 with tab3:
     df_clust = data["export_clusters"].copy()
     df_prof = data["cluster_profiles"].copy()
@@ -699,9 +691,7 @@ with tab3:
         hide_index=True,
     )
 
-# =============================================================================
 # TAB 4: SENSITIVITY & STRESS TEST
-# =============================================================================
 with tab4:
     df_sens = data["sensitivity_summary"].copy()
     df_shifts = data["sensitivity_shifts"].copy()
@@ -826,9 +816,7 @@ with tab4:
     fig_shift.update_layout(height=540)
     st.plotly_chart(fig_shift, use_container_width=True)
 
-# =============================================================================
 # TAB 5: PIPELINE AUDIT & OBSERVABILITY
-# =============================================================================
 with tab5:
     st.subheader("Observability Pipeline & Audit Kelengkapan Data")
 
@@ -875,9 +863,7 @@ with tab5:
         else:
             st.caption("File logs/acquisition.log tidak ditemukan.")
 
-# =============================================================================
 # TAB 6: AI TRADE ANALYST & EVALUASI AKURASI (SOAL 4)
-# =============================================================================
 with tab6:
     st.subheader("AI Trade Analyst (Data-Grounded Chatbot)")
     st.caption(
